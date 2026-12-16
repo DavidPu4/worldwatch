@@ -2,6 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { startMap } from './globe.js';
 import { hazards, readJSON, usable, kinds } from './feeds.js';
+import { pollHeadlines, combine } from './data/direct.js';
 import {
   wars,
   legend,
@@ -31,6 +32,7 @@ const now = ref(Date.now()),
   loading = ref(false),
   events = ref([]),
   stamp = ref(0),
+  rss = ref(0),
   live = ref([]);
 const repo = 'https://github.com/DavidPu4/worldwatch';
 const fmt = new Intl.DateTimeFormat('en-GB', {
@@ -102,6 +104,7 @@ function reset() {
 async function load() {
   if (loading.value) return;
   loading.value = true;
+  const direct = pollHeadlines();
   const [reports, backup] = await Promise.allSettled([
     readJSON('./reports.json'),
     readJSON('./hazards.json'),
@@ -113,7 +116,10 @@ async function load() {
     (e) => e.kind === 'conflict' || e.kind === 'news',
   );
   if (reports.value?.events && reports.value.updatedAt >= stamp.value) {
-    headlines = ['news', 'conflict'].flatMap((k) => byKind(reports.value, k));
+    headlines = [
+      ...headlines,
+      ...['news', 'conflict'].flatMap((k) => byKind(reports.value, k)),
+    ];
     stamp.value = reports.value.updatedAt;
   }
   const names = ['quake', 'nature'];
@@ -123,11 +129,17 @@ async function load() {
       : byKind(backup.value, k),
   );
   const sort = (a, b) => b.time - a.time;
-  events.value = [...headlines, ...cache.flat()].sort(sort);
-  const feeds = await Promise.allSettled(names.map(hazards));
+  events.value = [...combine(headlines, Date.now()), ...cache.flat()].sort(
+    sort,
+  );
+  const [feeds, updated] = await Promise.all([
+    Promise.allSettled(names.map(hazards)),
+    direct,
+  ]);
+  rss.value = updated.count;
   live.value = names.filter((_, i) => feeds[i].status === 'fulfilled');
   events.value = [
-    ...headlines,
+    ...combine([...updated.events.filter(usable), ...headlines], Date.now()),
     ...feeds.flatMap((r, i) => r.value ?? cache[i]),
   ].sort(sort);
   checked.value = Date.now();
@@ -661,8 +673,17 @@ onMounted(() => {
                   ' UTC'
                 : 'Hazard feeds unavailable · saved data'
           }}</span>
-          <span v-if="stamp"
-            >News &amp; conflict snapshot · {{ time(stamp) }}</span
+          <span v-if="rss"
+            >{{ rss }} publisher feeds checked ·
+            <a
+              :href="repo + '/tree/main/demo/data'"
+              target="_blank"
+              rel="noopener"
+              >Sources</a
+            ></span
+          >
+          <span v-if="stamp && Date.now() - stamp < 7 * 86400000"
+            >Additional reports · {{ time(stamp) }}</span
           >
         </div>
       </template>

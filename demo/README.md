@@ -4,7 +4,7 @@
 
 The demo reuses the project's Cesium imagery, territory comparisons, case studies and trade model. It works without an account. A pannable 2D map uses the bundled Natural Earth tiles when WebGL is unavailable.
 
-- **Monitor** checks the USGS and NASA EONET feeds every five minutes while visible. The refresh button also reads the latest published [news snapshot](data/). Check the timestamp below the feed. A location can represent a city, region or country mentioned in a report.
+- **Monitor** checks the USGS, NASA EONET and [five publisher feeds](data/) every five minutes while visible. It also reads the latest published news snapshot. Check the timestamp below the feed. A location can represent a city, region or country mentioned in a report.
 - **Territory** compares two historical maps for each of 11 regions. Open the source links and methods for each comparison.
 - **Predictive History** includes 14 mapped case studies and an interactive five-year trade scenario. Saved scenarios stay in the current browser.
 - **Video demo** plays the narrated desktop tour. Copy a chapter link to share a specific scene, such as [the simulator](https://davidpu4.github.io/worldwatch/watch/#t=217).

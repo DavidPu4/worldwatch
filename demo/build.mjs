@@ -1,10 +1,12 @@
 import { build } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import { fileURLToPath } from 'node:url';
-import { cp, mkdir, stat, writeFile } from 'node:fs/promises';
+import { cp, stat, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { snapshot } from './data/snapshot.mjs';
 import { hazards } from './feeds.js';
+import earth from '../src/data/local_data/natural_earth/populated_places.json' with { type: 'json' };
+import { areaAt } from '../server/providers/news/areas.js';
 
 // A separate Vite root keeps local provider configuration and device APIs off Pages.
 const root = fileURLToPath(new URL('.', import.meta.url));
@@ -19,7 +21,41 @@ await build({
   base: './',
   envDir: false,
   publicDir: false,
-  plugins: [vue()],
+  plugins: [
+    vue(),
+    {
+      name: 'worldwatch-public-rss',
+      enforce: 'pre',
+      // The local resolver reads country polygons from disk. The browser only
+      // needs their country codes for a finite set of Natural Earth city labels.
+      resolveId(id, importer = '') {
+        importer = importer.replaceAll('\\', '/');
+        if (
+          id === './news/areas.js' &&
+          importer.endsWith('/predictiveWorldNews.js')
+        )
+          return '\0worldwatch:city-country';
+        if (
+          id === '../common/http.js' &&
+          importer.endsWith('/news/upstream.js')
+        )
+          return resolve(base, 'src/sources/httpBody.js');
+      },
+      load(id) {
+        if (id !== '\0worldwatch:city-country') return;
+        const lookup = {};
+        for (const [, lat, lon, rank, population] of earth.places) {
+          if (rank <= 3 && population >= 10)
+            lookup[[lat, lon]] = areaAt(lat, lon)?.code;
+        }
+        return (
+          'const codes=' +
+          JSON.stringify(lookup) +
+          '; export function areaAt(lat,lon){return {code:codes[[lat,lon]]}}'
+        );
+      },
+    },
+  ],
   build: {
     outDir: dest,
     emptyOutDir: false,
