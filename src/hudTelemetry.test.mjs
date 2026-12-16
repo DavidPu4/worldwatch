@@ -33,16 +33,16 @@ test('Header defaults to two-tone ALL-SOURCE // OSINT and caps host overrides <=
   assert.deepEqual(
     formatHudIdentityParts({
       classification: 'FRONTIER',
-      system: '@BILAWAL',
+      system: '@TRACKER',
     }),
-    { tier: 'FRONTIER', handle: '@BILAWAL' },
+    { tier: 'FRONTIER', handle: '@TRACKER' },
   );
   assert.equal(
     formatHudClearanceLine({
       classification: 'FRONTIER',
-      system: '@BILAWAL',
+      system: '@TRACKER',
     }),
-    'FRONTIER // @BILAWAL',
+    'FRONTIER // @TRACKER',
   );
   // Legacy CLEARANCE: prefix and inline handle are normalized cleanly without duplication.
   assert.deepEqual(
@@ -55,11 +55,11 @@ test('Header defaults to two-tone ALL-SOURCE // OSINT and caps host overrides <=
   // Excess standing ribbons are trimmed before the @HANDLE so the header stays <= 44 chars.
   const trimmed = formatHudClearanceLine({
     classification: 'CARTOGRAPHER // RX // CORE // FIRST LIGHT',
-    system: '@BILAWALSIDHU',
+    system: '@WORLDWATCH01',
   });
   assert.ok(trimmed.length <= HUD_MAX_LINE_CHARS, trimmed);
   assert.ok(trimmed.startsWith('CARTOGRAPHER // '));
-  assert.ok(trimmed.endsWith('@BILAWALSIDHU'), trimmed);
+  assert.ok(trimmed.endsWith('@WORLDWATCH01'), trimmed);
 
   // Even a very long handle on the longest tier fits <= 44 chars.
   const longHandle = formatHudClearanceLine({

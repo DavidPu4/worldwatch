@@ -9,4 +9,4 @@
   and freed when no GPU icon primitive is active without losing static slot
   caching, while hidden, empty, and destroyed primitives immediately release
   stale atlas textures, VAOs, vertex/index buffers, and extras float textures
-  and recover cleanly across layer toggles (Bilawal Sidhu, #2272).
+  and recover cleanly across layer toggles (#2272).

@@ -4,5 +4,4 @@
   Mapped ALPR Cameras, Mapped Installations (by class), Data Centers, Dams
   and Earthquakes (by depth band) have them; while a row's own controls show
   a colour key, the dots give way to it. A layer names its colours from the
-  constants it draws with, in an optional `getMapSwatch()` (Bilawal Sidhu,
-  @bilawalsidhu, #2245).
+  constants it draws with, in an optional `getMapSwatch()` (#2245).

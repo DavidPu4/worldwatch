@@ -8,4 +8,4 @@
   gating), pure WebGL luminous CCTV glow dots with 4-band altitude thinning,
   hover cluster summaries, and Data Layers `VIDEO`/`STILL`/`UNKNOWN` filter
   pills, plus translucent smoked-glass callouts and z4 ambient-label dimming
-  under live aircraft contacts (Bilawal Sidhu, #2204).
+  under live aircraft contacts (#2204).

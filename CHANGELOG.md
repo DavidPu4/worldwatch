@@ -312,7 +312,7 @@
   one a frame, a poll's forty within a second (samehkhamis, #2025).
 
 - Expand multi-layer AR detection annotations with unified density budgets,
-  fixture half-brackets, and weighted allocation (bilawalsidhu, #2021).
+  fixture half-brackets, and weighted allocation (#2021).
 
 - The satellite view sheet is redrawn: imaging, telecom, Starlink, probe,
   rocket-body and fragment sprites are now drawn from spacecraft models, at
@@ -324,7 +324,7 @@
   probing, pause guards across scenes/Cockpit/stories, dormant share-link
   restoration, and a persisted Data Layers switch; fix stray left-edge wheel,
   tour, and style-reveal writes that reopened the Visual panel on cold start
-  (bilawalsidhu, #2017).
+  (#2017).
 
 - The Keyhole HUD's summary caret blinks from the HUD's timer instead of an
   endless CSS animation, so the page no longer redraws every frame for it; it
@@ -339,7 +339,7 @@
   `Vault`, `Dual Bezel`, and `Classic`) under Visual → Overlay → HUD → Style
   with aligned CSS corner registration marks, real `LIVE` / `REPLAY` / `REC`
   clock states driven by the world clock and recording controls, and a host
-  identity hook (`bilawalsidhu`, #2003).
+  identity hook (#2003).
 
 - A city or town's centre node from the place search (`place=city` or
   `place=town` with no extent) frames as a city, not as a neighbourhood:
@@ -400,13 +400,11 @@ Smooth true-size 2D-to-3D zoom handoffs across Flights, Military Flights, Local 
 - Keep orbital 3D stations and satellites in front of surface GPU sprites
   (vessels, flights, military, rail, transit) without affecting wheel-zoom
   ground depth picks, and smooth ISS and Tiangong close-up dot-to-model
-  handoffs, centered orbit rings, and per-frame ring rotation (bilawalsidhu,
-  #1992).
+  handoffs, centered orbit rings, and per-frame ring rotation (#1992).
 
 - Draw contact sprites and 3D models above flight, military, vessel, transit,
   rail, launch and satellite trails by routing default-blend line sets at or
-  below `TRAIL_DRAW_ORDER` into Cesium's pre-opaque pass (bilawalsidhu,
-  #1989).
+  below `TRAIL_DRAW_ORDER` into Cesium's pre-opaque pass (#1989).
 
 - Keep a selected flight's history trail out of the ground at its airports.
   The track history sends 0 for a waypoint with no altitude, including the
@@ -3045,8 +3043,7 @@ Smooth true-size 2D-to-3D zoom handoffs across Flights, Military Flights, Local 
 - Add source-backed voice outlines without public Overpass calls: bundled Census and
   Who's On First boundaries cover places and neighborhoods, OpenFreeMap tiles
   cover streets, buildings, and grounds, and guarded Nominatim lookup handles
-  remaining named areas with bounded caching and usage limits (bilawalsidhu,
-  #842).
+  remaining named areas with bounded caching and usage limits (#842).
 - Preserve standalone server-token maps, project tile outlines only on demand,
   select building components with their holes independently, preserve non-Latin
   street-name marks, and enforce public Nominatim spacing at fetch invocation.
@@ -3352,7 +3349,7 @@ Smooth true-size 2D-to-3D zoom handoffs across Flights, Military Flights, Local 
   100% feather; explicit settings and historical links retain their values. Give
   Tactical, Operator and Minimal text black backplates only when Scope is OFF,
   including vertical metadata, without changing the original HUD text color, glow or
-  opacity. Scope ON retains its original HUD presentation (bilawalsidhu, #1410).
+  opacity. Scope ON retains its original HUD presentation (#1410).
   Keep title and tagline positions stable when toggling Scope, include the eye
   in the title backing, and brighten the two secondary labels only with Scope OFF.
 

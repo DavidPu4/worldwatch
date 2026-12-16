@@ -6,4 +6,4 @@
   catalog support with `satcat: false` handling, canonical constellation/country/
   orbit metadata, selection-triggered GNSS sibling highlighting (GPS, Galileo,
   GLONASS, BeiDou), and bounded round-robin SGP4 budgets for expanded catalogs
-  (Bilawal Sidhu, @bilawalsidhu, #2206).
+  (#2206).

@@ -4,4 +4,4 @@
   deferred pins across consecutive frames without hitting the 2 s miss cooldown
   or exhausting retry arms, and time-slicing GeoJSONL parsing in ~4 ms chunks
   via `parseGeojsonLinesAsync` with clean cancellation on disable
-  (bilawalsidhu, #2278).
+  (#2278).

@@ -8,5 +8,4 @@
   subordinates ambient flights over 250–800 km camera altitude when any static
   layer is enabled (`staticLayerPresence.js`), and adds a shared 240 ms
   collapse / 160 ms handoff / 220 ms bloom selection transition with
-  `cubicInOut` flights (`createAtlasSelectionCollapse`) (Bilawal Sidhu,
-  @bilawalsidhu, #2270).
+  `cubicInOut` flights (`createAtlasSelectionCollapse`) (#2270).

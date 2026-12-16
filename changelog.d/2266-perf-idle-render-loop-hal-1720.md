@@ -6,5 +6,4 @@
   `rocket-launches` so idle overviews release the loop; coalesce low-rate 3 Hz
   idle timers for flights, military, satellites, and vessels onto one shared
   phase bucket; and stop rescanning the full satellite catalog on inter-pace
-  frames while preserving zero-lag timeline scrubbing when paused (Bilawal Sidhu,
-  #2266).
+  frames while preserving zero-lag timeline scrubbing when paused (#2266).

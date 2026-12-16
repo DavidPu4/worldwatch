@@ -3,4 +3,4 @@
   without reopening a closed panel. Satellite Spotlight now enforces
   isolate/exclude dot hiding across rendering, tracking, overlays, and live
   regional boundary crossings, and matches multi-group satellite records
-  (Bilawal Sidhu, @bilawalsidhu, #2191).
+  (#2191).

@@ -10,4 +10,4 @@
   close-up sprites, and block stray map clicks while in cockpit or Orbital View.
   Tracked aircraft use a thinner dashed ring, Orbital View AR labels stay clear
   of the HUD chrome, focus dimming reaches more layers cleanly, and HUD panels
-  adopt the dark glass styling (Bilawal Sidhu, @bilawalsidhu, #2180).
+  adopt the dark glass styling (#2180).

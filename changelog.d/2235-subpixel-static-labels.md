@@ -4,4 +4,4 @@
   News, OSM Places, Wildlife Sightings, Bikeshare, Radio, Transit, and CCTV
   cards) at pure subpixel precision during camera pan and drag instead of
   integer-snapping their placement rects and leader offsets, eliminating pan
-  wobble with zero stop-frame jump (Bilawal Sidhu, @bilawalsidhu, #2235).
+  wobble with zero stop-frame jump (#2235).

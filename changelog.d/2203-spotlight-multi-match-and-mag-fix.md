@@ -2,4 +2,4 @@
   Analyst, voice actions, and v2 share links, add polar/antimeridian-safe bbox
   area framing for continents and maritime basins, bridge aircraft `typeCode`
   across `flights` and `military`, and classify WorldView Legion and Tanager
-  as imaging satellites (bilawalsidhu, #2203).
+  as imaging satellites (#2203).

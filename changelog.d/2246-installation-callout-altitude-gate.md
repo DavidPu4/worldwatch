@@ -8,4 +8,4 @@
   when every side crosses one. Where a host's installation labels have an
   altitude band, Detection names no unselected site at or under it. Closing a
   mapped installation's Context card (× or Esc) lets the site go on the map too
-  (Bilawal Sidhu, @bilawalsidhu, #2246).
+  (#2246).

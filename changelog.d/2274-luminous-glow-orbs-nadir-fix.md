@@ -7,4 +7,4 @@
   starts stem pitch foreshortening at `48°` and caps eased stem height by the
   live pitch envelope to reach `0` by `74°`, and tracks active billboard
   dissolves in `draw.js` so static icon sets skip per-frame dissolve scans
-  (Bilawal Sidhu, @bilawalsidhu, #2274).
+  (#2274).

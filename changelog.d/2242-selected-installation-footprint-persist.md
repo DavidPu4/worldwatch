@@ -5,5 +5,4 @@
   tile edges, and stays when the view zooms out past the 16-tile cap, where
   the layer loads bundled name points without footprints. A closer view's
   tiles no longer replace it, and it goes at once on deselect, on another
-  selection or when the layer is turned off (Bilawal Sidhu, @bilawalsidhu,
-  #2242).
+  selection or when the layer is turned off (#2242).

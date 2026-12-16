@@ -2,7 +2,7 @@
 
 ## Site clips
 
-The following animated images in `site/` are the clips shown on [godseyeview.ai](https://godseyeview.ai), converted to animated WebP for the README. Bilawal Sidhu and Halfpixel, Inc. created them and have authorized their inclusion and redistribution as part of this public repository and its project documentation.
+The following animated images in `site/` are the clips shown on [godseyeview.ai](https://godseyeview.ai), converted to animated WebP for the README. The copyright holders listed below created the clips and authorized their inclusion and redistribution as part of this public repository and its project documentation.
 
 - `site/hero.webp`
 - `site/voice.webp`
@@ -26,11 +26,9 @@ The launch-era capture GIFs that this page listed before were removed from the R
 
 ## Public README PNGs
 
-Bilawal Sidhu published the following PNG in the existing public `bilawalsidhu/gods-eye-view` repository and authorized their continued inclusion and redistribution with this repository and its project documentation:
+The original publisher of [`open-source-survey.png`](open-source-survey.png) in God's Eye View authorized its continued inclusion and redistribution with this repository and its project documentation.
 
-- `open-source-survey.png`
-
-Source: [`assets/open-source-survey.png`](https://github.com/bilawalsidhu/gods-eye-view/blob/7afb3beefb2dd39110ed117c8f06825e9ca2ada4/assets/open-source-survey.png) in public repository commit [`7afb3beefb2dd39110ed117c8f06825e9ca2ada4`](https://github.com/bilawalsidhu/gods-eye-view/commit/7afb3beefb2dd39110ed117c8f06825e9ca2ada4). The localized files preserve the source bytes unchanged.
+The localized files preserve the original [`assets/open-source-survey.png`](https://github.com/DavidPu4/worldwatch/blob/7afb3beefb2dd39110ed117c8f06825e9ca2ada4/assets/open-source-survey.png) from [commit `7afb3be`](https://github.com/DavidPu4/worldwatch/commit/7afb3beefb2dd39110ed117c8f06825e9ca2ada4) byte for byte.
 
 These files are not covered by the project's MIT License. No permission is granted for standalone reuse or modification. Commercial reuse outside this repository requires separate permission. No share-alike license applies.
 

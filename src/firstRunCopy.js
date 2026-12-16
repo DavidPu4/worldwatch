@@ -12,10 +12,5 @@ export const ENVIRONMENTAL_TITLE = msg('ENVIRONMENTAL');
 export const FIRST_RUN_LINKS = Object.freeze({
   /** The open-source repository. */
   source: 'https://github.com/DavidPu4/worldwatch',
-  youtube: 'https://www.youtube.com/@bilawalsidhu',
-  x: 'https://x.com/bilawalsidhu',
-  instagram: 'https://www.instagram.com/bilawal.ai',
-  linkedin: 'https://www.linkedin.com/in/bilawalsidhu',
-  website: 'https://bilawal.ai',
   halfpixel: 'https://halfpixel.ai',
 });

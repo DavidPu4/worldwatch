@@ -5,7 +5,6 @@
   "description": "Worldwatch maps news reports on a 3D globe, compares dated territorial maps and tracks forecasts.",
   "type": "module",
   "license": "MIT",
-  "author": "Bilawal Sidhu",
   "contributors": ["DavidPu4"],
   "homepage": "https://github.com/DavidPu4/worldwatch#readme",
   "repository": {

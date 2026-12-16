@@ -31,4 +31,4 @@
   (WebGL 1 keeps the classic markers), and write nothing on a steady pan.
   Glow-mode CCTV renders luminous cyan-blue radial-glow orbs with white inner
   pips for video and unverified feeds (coral-amber for stills). Open Core's
-  default markers are unchanged (bilawalsidhu, #2237).
+  default markers are unchanged (#2237).

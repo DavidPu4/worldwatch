@@ -13,4 +13,4 @@
   so zooming in only adds sites and zooming out only removes them. On a cold
   load, polygons that arrive before the names pack are outlined without a
   marker until its point is known, so a marker is never drawn at a provisional
-  point and then moved (Bilawal Sidhu, @bilawalsidhu, #2241).
+  point and then moved (#2241).

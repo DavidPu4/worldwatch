@@ -277,7 +277,7 @@ test('atlas ALPR stems grow and sink one cached sprite at a time, the foot on it
     };
   };
   const full = (ALPR_ATLAS_WIDTH_PX * 96) / 48;
-  // Bilawal's sweep: 8 km range down through 4.4 km and 3.5 km to 1 km and
+  // Sweep from 8 km down through 4.4 km and 3.5 km to 1 km and
   // back out to 6 km, as eye heights at 35 degrees, 15 m a frame.
   const heights = [];
   for (let h = 4_600; h >= 570; h -= 15) heights.push(h);
