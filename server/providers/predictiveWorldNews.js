@@ -152,7 +152,7 @@ const urgent =
 const major =
   /\b(?:deadly|kills|death toll|displaces|thousands|million (?:people|children)|outbreak|famine|earthquake|eruption|massive|evacuat\w*|ceasefire|resigns?|coup|wins? (?:the )?election|landmark ruling|political prisoners|amnesty|pardons? .*1,000|trade deal|default|recession|tariffs|emergency|peace agreement)\b/i;
 
-export function parseWorldNews(feed, text, now) {
+function parse(feed, text, now) {
   if (!/<rss\b/i.test(text) || !text.includes('</channel>'))
     throw new Error('Invalid news feed');
   const reports = [];
@@ -264,5 +264,5 @@ export const worldNewsFeeds = [
   name: feed.name,
   url: feed.url,
   minIntervalMs: feed.minIntervalMs ?? 60_000,
-  parse: (text, nowMs = Date.now()) => parseWorldNews(feed, text, nowMs),
+  parse: (text, nowMs = Date.now()) => parse(feed, text, nowMs),
 }));
