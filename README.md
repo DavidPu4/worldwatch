@@ -4,11 +4,15 @@
 
 # Worldwatch
 
+**[Live demo](https://davidpu4.github.io/worldwatch/)** &nbsp;·&nbsp; **[Video demo · 4:28](https://davidpu4.github.io/worldwatch/watch/)** &nbsp;·&nbsp; [GitHub](https://github.com/DavidPu4/worldwatch)
+
 **Explore breaking news, compare territorial maps and track forecasts on a 3D globe.**
 
 Worldwatch groups reports from 28 feeds by location. Select a marker to read the original reporting, compare two map editions to see what changed, or test a trade scenario and save a prediction for later review.
 
-[Run locally](#run-locally) · [Conflict Map](CONFLICT_MAP.md) · [Predictive History](PREDICTIVE_HISTORY.md) · [Source and license notes](#sources-and-licenses)
+In the browser, select a marker to read a report, compare two [territory maps](https://davidpu4.github.io/worldwatch/#territory), or try the trade simulator in [Predictive History](https://davidpu4.github.io/worldwatch/#atlas). The demo checks USGS and NASA feeds every five minutes while open and shows the publication time of the news and conflict snapshot. The chaptered video covers the full desktop app, including flights, street traffic and local AI.
+
+[Run locally](#run-locally) · [Browser demo](demo/) · [Conflict Map](CONFLICT_MAP.md) · [Predictive History](PREDICTIVE_HISTORY.md) · [Source and license notes](#sources-and-licenses)
 
 ## Worldwatch features
 

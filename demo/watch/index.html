@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080f18" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Watch Worldwatch in action. Follow a flight, explore reports on a globe and see how a trade scenario becomes a testable forecast."
+    />
+    <title>Worldwatch in action · Video demo</title>
+    <link rel="icon" href="../icons/icon-192.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./player.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Project" class="wrap">
+        <a class="brand" href="../">
+          <img src="../icons/icon-192.png" width="46" height="46" alt="" />
+          Worldwatch
+        </a>
+        <a
+          class="github"
+          href="https://github.com/DavidPu4/worldwatch"
+          aria-label="Worldwatch source code on GitHub"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 6 1.5 12 7 18M17 6l5.5 6-5.5 6M14 4l-4 16" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a class="launch" href="../">
+          Live demo
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 12h16m-7-7 7 7-7 7" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1>Worldwatch in action</h1>
+        <span class="duration">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
+          <time datetime="PT4M28S">4 min 28 sec</time>
+        </span>
+      </div>
+      <div class="theater">
+        <div class="screen">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            poster="./poster.jpg"
+            src="./Worldwatch.mp4"
+            aria-label="Worldwatch project walkthrough"
+            width="1920"
+            height="1080"
+          >
+            <track
+              kind="captions"
+              label="English"
+              srclang="en"
+              src="./Worldwatch.vtt"
+            />
+            <a href="./Worldwatch.mp4">Open the Worldwatch video</a>
+          </video>
+          <button id="play" type="button" aria-label="Play walkthrough" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M6 4a1 1 0 0 1 1.5-.87l13 8a1 1 0 0 1 0 1.74l-13 8A1 1 0 0 1 6 20Z"
+              />
+            </svg>
+          </button>
+        </div>
+        <p id="failure" role="alert" hidden>
+          This browser couldn’t load the video.
+          <a href="./Worldwatch.mp4">Open the MP4 directly</a> or
+          <a href="../">try the live demo</a>.
+        </p>
+        <div class="current" hidden>
+          <div>
+            <p class="kicker" id="position"></p>
+            <h2 id="title"></h2>
+            <p id="description"></p>
+          </div>
+          <button id="copy" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="m9 15 6-6M9.8 6.2l2.6-2.6a5.7 5.7 0 0 1 8 8l-2.6 2.6M14.2 17.8l-2.6 2.6a5.7 5.7 0 0 1-8-8l2.6-2.6"
+              />
+            </svg>
+            <span role="status">Copy chapter link</span>
+          </button>
+          <input id="link" aria-label="Chapter link to copy" readonly hidden />
+        </div>
+        <section class="chapters" aria-labelledby="chapters-label" hidden>
+          <div class="chapters-head">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 5h18M3 12h8M3 19h8m5-8 6 4.5-6 4.5z" />
+            </svg>
+            <h2 id="chapters-label">Chapters</h2>
+            <span id="count"></span>
+          </div>
+          <ol></ol>
+        </section>
+      </div>
+      <footer>
+        <p>
+          Recorded in the desktop app. The live demo includes a selection of
+          features that run in your browser.
+        </p>
+        <details>
+          <summary>Credits</summary>
+          <p>
+            Project tour by
+            <a href="https://github.com/DavidPu4">DavidPu4</a>. Narration
+            generated with George from
+            <a
+              href="https://huggingface.co/kyutai/pocket-tts-without-voice-cloning"
+              >Kyutai Pocket TTS</a
+            >
+            (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a
+            >), adjusted for pitch and pace, then mixed with music.
+          </p>
+          <p>
+            <a
+              href="https://github.com/DavidPu4/worldwatch#sources-and-licenses"
+              >Sources and licenses</a
+            >
+            &nbsp;·&nbsp;
+            <a
+              href="https://github.com/DavidPu4/worldwatch/blob/main/THIRD_PARTY_NOTICES.md"
+              >Third-party notices</a
+            >
+          </p>
+        </details>
+      </footer>
+    </main>
+  </body>
+</html>
