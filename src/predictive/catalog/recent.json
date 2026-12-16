@@ -1,0 +1,300 @@
+{
+  "si4EYawkU1U": {
+    "summary": "Why do some followers recognize a spiritual leader as the Messiah? The discussion pairs a documentary about Menachem Mendel Schneerson with Chaim Potok’s novels about Asher Lev, a painter caught between artistic freedom and belonging to a religious community.",
+    "question": "Where does Potok’s fictional portrait of a mentor depart from the documentary evidence about religious leadership?"
+  },
+  "gmbUi6BWoHE": {
+    "summary": "The account follows Chabad from its Eastern European roots to Brooklyn and a worldwide network of emissaries. It asks how a shared mission, family ties and local autonomy can keep distant communities connected across generations.",
+    "question": "What could the expansion of local institutions tell us about religious outreach, and what would it leave unexplained about political influence?"
+  },
+  "zUDVdXFEXPw": {
+    "summary": "Recordings of meetings between religious leaders and public figures form the starting point for a claim about political influence. The key gap is causation. Meeting a politician can show access, but a policy decision requires separate evidence.",
+    "question": "Which decisions, if any, changed following these meetings, and what records would establish why?"
+  },
+  "BsdK3BekJZs": {
+    "summary": "The series opens with Jewish mysticism and the limits of human perception. It places Plato’s cave and Kant’s account of knowledge alongside cosmology, evolution, Marx and Freud to ask how very different traditions explain change.",
+    "question": "Which of these comparisons offers a testable explanation, and which functions as a metaphor?"
+  },
+  "dd3dXZcgJ0o": {
+    "summary": "A personal account of studying across disciplines explores the tradeoffs between conventional career success, intellectual curiosity and relationships. The discussion turns to a practical forecasting problem: deciding when a missed deadline should count as a failed prediction.",
+    "question": "What deadline and evidence would make you withdraw a prediction instead of moving it forward?"
+  },
+  "ErPOGZcUDlI": {
+    "theme": "AI infrastructure",
+    "region": "Santa Clara, United States",
+    "code": "US",
+    "lat": 37.3541,
+    "lon": -121.9552,
+    "summary": "This December update withdraws the November prediction that Jensen Huang would not return to Nvidia. It argues the earlier analysis underestimated his leverage. Nvidia can sell chips to more customers when open AI models thrive. OpenAI and Anthropic have incentives to keep customers on their own platforms.",
+    "previewTerms": "overwhelmed problematic customers competition flexibility compromise circular financing",
+    "assessment": "The revision turns on bargaining power. A supplier that helps finance its customers can become harder to replace, but a slowdown in their orders could expose several firms to the same loss. The argument about coordinated pressure on Huang remains speculative.",
+    "question": "Would customers keep placing large chip orders if Nvidia stopped helping finance them?",
+    "relatedId": "rvvKZ619Ses",
+    "relatedLabel": "Compare the November prediction",
+    "forecasts": [
+      {
+        "key": "leadership",
+        "horizon": "2026–28",
+        "anchor": "the-democratic-party",
+        "claim": "The update expects two years of pressure on Huang, including congressional scrutiny of his leadership at Nvidia beginning in 2027.",
+        "signal": "Check whether hearings or subpoenas name Huang directly. General inquiries into AI regulation would be weaker evidence."
+      },
+      {
+        "key": "leverage",
+        "horizon": "No deadline",
+        "anchor": "circular-financing",
+        "claim": "Huang is expected to retain influence even if he resigns again. A deal with OpenAI and Anthropic remains possible because both need Nvidia chips.",
+        "signal": "Compare changes in leadership with the terms of supply and financing agreements."
+      },
+      {
+        "key": "systems",
+        "horizon": "2027",
+        "anchor": "the-year-of-breakdown",
+        "claim": "The closing outlook anticipates wider disruption to essential infrastructure during 2027.",
+        "signal": "Compare the frequency and duration of major service interruptions with 2026. The forecast gives no numerical threshold."
+      },
+      {
+        "key": "markets",
+        "horizon": "2027 outlook",
+        "anchor": "the-year-of-breakdown",
+        "claim": "The same outlook anticipates a severe stock market decline. It specifies neither a benchmark nor the size of the fall.",
+        "signal": "Choose an index, drawdown threshold and review date before scoring this prediction."
+      }
+    ]
+  },
+  "WeaQ0P1sjUY": {
+    "summary": "The Tokyo discussion opens with outages and asks how a complex network fails when backup capacity and experienced staff disappear. It later shifts to mystical traditions and a speculative interpretation of power. The two arguments rely on different kinds of evidence.",
+    "question": "How would outage records distinguish a loss of backup capacity from a common design fault?",
+    "code": "JP",
+    "forecasts": [
+      {
+        "key": "outages",
+        "claim": "Further technology outages are expected, with widespread blackouts described as a possibility starting in 2027.",
+        "anchor": "accidental-or-intentional",
+        "horizon": "From 2027"
+      }
+    ]
+  },
+  "rvvKZ619Ses": {
+    "headline": "Huang’s departure and the cost of losing backup capacity",
+    "theme": "System resilience",
+    "region": "United States",
+    "code": "US",
+    "lat": 39.8,
+    "lon": -98.6,
+    "summary": "The November update connects interruptions in aviation and banking to a loss of spare capacity, adaptability and professional judgment. It applies the same argument to Nvidia, asking what happens when an institution loses a leader who coordinated many suppliers.",
+    "assessment": "A leadership change tests whether suppliers rely on one person or on durable contracts. A rapid return to ordinary business after a handover would weaken the claim that the network depends on its founder.",
+    "question": "Which services recovered quickly, and what backup arrangements did they have in common?",
+    "relatedId": "ErPOGZcUDlI",
+    "relatedLabel": "Read the December correction",
+    "forecasts": [
+      {
+        "key": "return",
+        "horizon": "Revised Dec 4",
+        "claim": "The November prediction ruled out Huang’s return as Nvidia CEO. The December 4 update explicitly withdrew that prediction.",
+        "anchor": "two-predictions-and-the-limits-of-the-model",
+        "signal": "Compare the two dated accounts and the company’s leadership announcements."
+      },
+      {
+        "key": "valuations",
+        "horizon": "Early 2027",
+        "claim": "The update expected a reversal in AI valuations soon and suggested January or February 2027 as a possible window.",
+        "anchor": "two-predictions-and-the-limits-of-the-model",
+        "signal": "Check the timing and breadth of any sustained decline across AI businesses."
+      }
+    ]
+  },
+  "jNESiKXBkn4": {
+    "headline": "Where Congress and the White House could agree after the midterms",
+    "theme": "US midterm elections",
+    "region": "Washington, DC, United States",
+    "code": "US",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "summary": "The post-election review revisits why an earlier call gave Republicans a chance to keep the House. It questions the weight assigned to campaign spending and social media, then asks where a Democratic Congress might cooperate with the White House.",
+    "assessment": "A split government can cooperate on jobs and investment while fighting over investigations. Legislative votes on large technology projects offer a more useful test of that distinction than speeches.",
+    "question": "Would support for AI infrastructure survive a change in which party controls Congress?",
+    "forecasts": [
+      {
+        "key": "cooperation",
+        "horizon": "Next two years",
+        "anchor": "the-democratic-congress-and-the-trump-white-house",
+        "claim": "The November analysis expected substantial cooperation between congressional Democrats and the Trump administration over the next two years.",
+        "signal": "Compare legislation passed with support from both parties against bills that stalled or faced vetoes."
+      },
+      {
+        "key": "support",
+        "horizon": "Conditional",
+        "anchor": "the-ai-bubble-collapse",
+        "claim": "If AI investment falters, Congress and the White House are expected to cooperate on financial support for the industry.",
+        "signal": "Distinguish special rescue measures from previously budgeted investments."
+      }
+    ]
+  },
+  "3xwJFjWcFow": {
+    "headline": "Hong Kong’s race for credentials",
+    "theme": "Education and work",
+    "region": "Hong Kong",
+    "code": "HK",
+    "lat": 22.3193,
+    "lon": 114.1694,
+    "summary": "A Hong Kong discussion asks why educational competition accelerates even when the number of desirable places barely changes. It traces how parents react to falling admission rates, how tests shape habits of thought, and which credentials could lose value as AI improves.",
+    "question": "Do more hours of tutoring improve later work outcomes or mainly reshuffle the admissions ranking?"
+  },
+  "Ipj_Tdzokzo": {
+    "headline": "How US trade tensions could change Alberta’s vote",
+    "theme": "Political realignment",
+    "region": "Alberta, Canada",
+    "code": "CA",
+    "lat": 53.5461,
+    "lon": -113.4938,
+    "summary": "The Toronto discussion connects friction over US–Canada trade with political realignment in the Americas. It proposes three tests for the argument, including Alberta’s referendum debate and turnover in the US Congress. The claimed link between those events remains speculative.",
+    "question": "Which shifts in electoral support are better explained by local living costs than by a change in the international order?"
+  },
+  "YyUl1QerHjA": {
+    "summary": "This interpretation contrasts Max Weber’s account of the Protestant work ethic with the idea that people in power can break rules others must follow. Its account of religious influence on modern finance is conjectural. The useful comparison concerns who faces penalties for misconduct.",
+    "question": "Do similar violations bring different consequences for people with different levels of institutional influence?"
+  },
+  "q7GdLK1xwAo": {
+    "headline": "After the US visit, will Xi attend the G20?",
+    "theme": "US–China diplomacy",
+    "region": "G20 outlook · Florida",
+    "code": "US",
+    "lat": 25.81,
+    "lon": -80.35,
+    "summary": "The September summit review asks why relatively few Chinese executives attended and why the visit produced few major concessions. One interpretation is that Xi needs broader agreement at home. Holding back on a deal could also be a bargaining choice.",
+    "question": "Are trade commitments delayed across the board, or only where China has an incentive to wait?",
+    "relatedId": "BIl5vJn6ohI",
+    "relatedLabel": "Compare the May visit to China",
+    "forecasts": [
+      {
+        "key": "g20",
+        "anchor": "the-summit-and-the-state-dinner",
+        "horizon": "December 2026",
+        "claim": "The September discussion judged Xi likely to attend the G20 meeting in Florida in December.",
+        "signal": "Check the final attendance record. Sending a representative would be a different outcome."
+      }
+    ]
+  },
+  "hcuT_mpeTxo": {
+    "headline": "Canada’s provinces face different tradeoffs",
+    "theme": "Canadian federalism",
+    "region": "Toronto, Canada",
+    "code": "CA",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "summary": "The Toronto discussion uses a company restructuring as an analogy for Canada’s trade dispute with the US. It asks why energy exporters, central government and workers might want different deals, then considers what a provincial vote could actually change.",
+    "question": "Would a change in energy prices or federal revenue sharing alter support for separation?",
+    "forecasts": [
+      {
+        "key": "alberta",
+        "anchor": "the-falkland-islands-and-alberta",
+        "horizon": "No deadline",
+        "claim": "The discussion predicts a successful independence vote in Alberta followed by a court challenge. It leaves the eventual legal outcome open.",
+        "signal": "Track the ballot wording, official results and any court decision separately."
+      }
+    ]
+  },
+  "5gyyAzfmWk4": {
+    "headline": "Austin’s influence and US political succession",
+    "theme": "US political power",
+    "region": "Austin, United States",
+    "code": "US",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "summary": "The Austin discussion links two different ideas about power in the US. One concerns presidential succession. The other asks whether a growing concentration of technology firms, investment and political influence could make Austin a new center of national power.",
+    "question": "Which institutions would have to shift to Texas for business growth to become durable political influence?",
+    "forecasts": [
+      {
+        "key": "term",
+        "anchor": "trumps-third-term",
+        "horizon": "Speculative",
+        "claim": "The discussion predicts a third Trump presidential term. It does not establish a lawful path to that outcome.",
+        "signal": "Separate speculation about succession from formal decisions and who actually takes office."
+      }
+    ]
+  },
+  "N2GFDDZtGQY": {
+    "summary": "The Los Angeles discussion traces a bargain behind the postwar monetary order. US consumers bought imports and exporters invested some of the proceeds back in US assets. It asks what happens to that arrangement when borrowing costs rise and confidence weakens.",
+    "question": "Would a fall in overseas demand for US debt also reduce the use of dollars in trade?"
+  },
+  "5rDMq-5_xkM": {
+    "headline": "Who benefits first when credit returns?",
+    "theme": "Credit and trade",
+    "region": "New York, United States",
+    "code": "US",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "summary": "The New York discussion follows money from Gulf energy producers through East Asian factories and back to American financial markets. The response to the 2008 crisis illustrates how stabilizing credit for banks can leave indebted households facing a much slower recovery.",
+    "question": "When credit conditions improve, how soon do household debt payments and business investment respond?"
+  },
+  "Z1G6WI1Q0M8": {
+    "headline": "Migration and bargaining power in Ceuta",
+    "theme": "Migration policy",
+    "region": "Ceuta, Spain",
+    "code": "ES",
+    "lat": 35.8894,
+    "lon": -5.3213,
+    "summary": "The discussion examines how arrivals in Ceuta affect negotiations between Spain, Morocco and the European Union. It argues that the cost of housing and public services could shift bargaining power. Pressure on those services alone cannot establish deliberate political coercion.",
+    "question": "Do changes in arrivals follow policy announcements, economic conditions or seasonal patterns?",
+    "forecasts": [
+      {
+        "key": "migration",
+        "anchor": "spain-migration-and-the-european-union",
+        "horizon": "Next few years",
+        "claim": "The August outlook anticipates a large increase in migration from Africa to Europe over the following few years.",
+        "signal": "Compare annual arrivals across routes to distinguish an overall increase from a shift between crossings."
+      }
+    ]
+  },
+  "A9Sr-4c-3Tg": {
+    "headline": "Argentina’s political outlook after the final",
+    "theme": "Argentina and the World Cup",
+    "region": "Buenos Aires, Argentina",
+    "code": "AR",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "summary": "This review revisits a political prediction built on an Argentina victory in the World Cup final. It explains how the premise failed and how much of the argument about Lionel Messi’s political future depended on one result. The discussion then shifts to Argentina’s foreign policy.",
+    "question": "Which parts of the political argument had evidence independent of the match?",
+    "relatedId": "E7QKiRnw0M8",
+    "relatedLabel": "Read the pre-final scenario",
+    "forecasts": [
+      {
+        "key": "islands",
+        "horizon": "By July 2027",
+        "anchor": "signs-leading-up-to-the-final",
+        "claim": "The July update expects the Falkland Islands dispute to regain international prominence within a year.",
+        "signal": "Look for a change in diplomatic negotiations or sustained international attention beyond annual statements."
+      }
+    ]
+  },
+  "E7QKiRnw0M8": {
+    "summary": "Before the World Cup final, the discussion imagined a path from football celebrity to political office in Argentina. It depended on Argentina winning and Messi scoring the decisive goal. The follow-up two days later revisits that premise and its implications.",
+    "question": "What would show that support from football fans could translate into votes?",
+    "relatedId": "A9Sr-4c-3Tg",
+    "relatedLabel": "See the post-final review"
+  },
+  "zbjLl85FLUc": {
+    "headline": "Japan’s aging workforce faces a decisive decade",
+    "theme": "Population and work",
+    "region": "Tokyo, Japan",
+    "code": "JP",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "summary": "The Tokyo discussion connects population aging to labor shortages, the cost of care and the debate about immigration. It asks whether the social ties that support cooperation in Japan could also make rapid institutional change more difficult.",
+    "question": "Could greater workforce participation and productivity offset a decline in the working-age population?",
+    "forecasts": [
+      {
+        "key": "aging",
+        "anchor": "how-do-i-see-japan-developing",
+        "horizon": "Through 2036",
+        "claim": "The July outlook treats the next decade as decisive for Japan and expects severe economic and social strain if demographic pressures remain unresolved.",
+        "signal": "Compare employment, output per worker and the demand for long-term care. The scenario has no fixed threshold for failure."
+      }
+    ]
+  },
+  "qRCSZoGC2Dg": {
+    "summary": "This discussion compares the failure of interconnected societies during the Bronze Age collapse with modern dependence on long supply chains. A later exchange on education recommends working through difficult books and checking the evidence behind news reports before accepting a sweeping analogy.",
+    "question": "Which modern institutions could absorb a disruption that ancient trading networks could not?"
+  }
+}

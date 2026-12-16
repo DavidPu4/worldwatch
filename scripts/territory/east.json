@@ -1,0 +1,145 @@
+[
+  {
+    "id": "syria",
+    "name": "Syria",
+    "codes": ["SY"],
+    "source": "https://commons.wikimedia.org/wiki/File:Syrian_Civil_War_map.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Ermanarich, NordNordWest and Wikimedia Commons contributors",
+    "bounds": [34.9, 32, 42.7, 37.6],
+    "groups": [
+      {
+        "name": "Syrian government and partners",
+        "colors": ["#cae7c4"]
+      },
+      {
+        "name": "Northeastern autonomous administration",
+        "colors": ["#e3d975"]
+      },
+      {
+        "name": "Local Druze authorities",
+        "colors": ["#e5a5e5"]
+      },
+      {
+        "name": "Israeli-held areas",
+        "colors": ["#848acc", "#9ea5ff"]
+      }
+    ],
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Syrian_Civil_War_map.svg",
+      "date": "2026-09-12",
+      "sha256": "716e456855110df6ff40adf4ddbfe020ac5cd77f0dc7b16f834f3564755d0408"
+    },
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/6/68/20260118151149%21Syrian_Civil_War_map.svg",
+      "date": "2025-12-31",
+      "sha256": "9f377372202fdfb98acc793cf840cb3dc582e7b06e136217c12c175c3f7184fe"
+    },
+    "note": "The source groups several authorities under one shade. Its legend changed between editions, so shading changes can reflect reclassification."
+  },
+  {
+    "id": "myanmar",
+    "name": "Myanmar",
+    "codes": ["MM"],
+    "source": "https://commons.wikimedia.org/wiki/File:Myanmar_civil_war.svg",
+    "license": "CC0",
+    "credit": "Ecrusized, NordNordWest and Wikimedia Commons contributors",
+    "bounds": [90, 9, 103, 29],
+    "groups": [
+      {
+        "name": "Military government and allies",
+        "colors": [
+          "#ebc0b3",
+          "#ebbfb2",
+          "#ebc0b2",
+          "#ebbeb2",
+          "#cf959c",
+          "#e899b7",
+          "#ed9595"
+        ]
+      },
+      {
+        "name": "Resistance and allied authorities",
+        "colors": [
+          "#cae7c4",
+          "#88c0f2",
+          "#96efef",
+          "#f3eba5",
+          "#ff7f2a",
+          "#a9e89b",
+          "#6bc681",
+          "#86decc",
+          "#c1e745",
+          "#cceadd",
+          "#e2e261",
+          "#a690df",
+          "#e56044"
+        ]
+      },
+      {
+        "name": "Other regional authorities",
+        "colors": [
+          "#f289e3",
+          "#ccd7d2",
+          "#b8b8ab",
+          "#c5bdc7",
+          "#b79d9d",
+          "#f59bab"
+        ]
+      }
+    ],
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Myanmar_civil_war.svg",
+      "date": "2026-10-06",
+      "sha256": "5257b9ae70a77b659fde7a15221818dac1b9c6309f2e89dc7172a2f7cad2e148"
+    },
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/c/c1/20251106045143%21Myanmar_civil_war.svg",
+      "date": "2025-10-31",
+      "groups": [
+        {
+          "name": "Military government and allies",
+          "colors": [
+            "#ebc0b3",
+            "#ebbfb2",
+            "#ebc0b2",
+            "#ebbeb2",
+            "#cf959c",
+            "#e899b7",
+            "#fade69"
+          ]
+        },
+        {
+          "name": "Resistance and allied authorities",
+          "colors": [
+            "#cae7c4",
+            "#88c0f2",
+            "#96efef",
+            "#f3eba5",
+            "#ff7f2a",
+            "#a9e89b",
+            "#6bc681",
+            "#86decc",
+            "#c1e745",
+            "#c1c1c1",
+            "#cd7c7c",
+            "#c190df"
+          ]
+        },
+        {
+          "name": "Other regional authorities",
+          "colors": [
+            "#f289e3",
+            "#cceadd",
+            "#e2e21d",
+            "#d8abe7",
+            "#ed9595",
+            "#f7f0b0"
+          ]
+        }
+      ],
+      "sha256": "37bc113b079e5ded823501c4b9fc8edfb56779c12ae58b16a549634d12045a4d"
+    },
+    "note": "Local authorities are grouped using each edition’s legend. Other regional authorities include non-participating and independently administered areas. These groupings simplify overlapping claims."
+  }
+]

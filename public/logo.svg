@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 104" role="img" aria-label="Worldwatch">
+  <title>Worldwatch</title>
+  <defs>
+    <linearGradient id="ww-sea" x1=".22" y1="0" x2=".75" y2="1">
+      <stop stop-color="#70ffe3"/>
+      <stop offset=".5" stop-color="#04e6f8"/>
+      <stop offset="1" stop-color="#0098ff"/>
+    </linearGradient>
+    <clipPath id="ww-disc"><circle cx="64" cy="52" r="41"/></clipPath>
+    <path id="ww-track" d="M19 57C-2 75 0 91 21 87C55 81 103 48 110 32C92 49 46 71 20 76C10 78 9 71 19 57Z"/>
+  </defs>
+  <g data-planet="">
+    <circle cx="64" cy="52" r="41" fill="url(#ww-sea)"/>
+    <g clip-path="url(#ww-disc)" stroke="#04192a">
+      <g transform="rotate(16 64 52)" fill="none" stroke-width="5">
+        <path d="M63 6C37 30 37 74 63 98M65 6C91 30 91 74 65 98"/>
+        <path d="M26 24Q64 43 102 24M17 50Q64 64 111 50M52 73Q79 78 106 72"/>
+      </g>
+      <use data-orbit-shadow="" href="#ww-track" fill="#04192a" stroke-width="6"/>
+    </g>
+  </g>
+  <g data-orbit="" fill="#ecffff">
+    <use href="#ww-track"/>
+    <path d="M111 1Q113 14 126 16Q113 18 111 31Q109 18 96 16Q109 14 111 1Z"/>
+  </g>
+</svg>

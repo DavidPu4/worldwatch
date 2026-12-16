@@ -1,0 +1,217 @@
+.cm-quick,
+.cm-modes,
+.ct-editions {
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  border-radius: 9px;
+  padding: 3px;
+  border: 1px solid #ffffff20;
+  background: #080e16;
+}
+.cm-modes {
+  margin-top: 11px;
+}
+.cm-view .cm-quick {
+  position: absolute;
+  top: 97px;
+  left: 48%;
+  transform: translateX(-50%);
+  pointer-events: auto;
+  background: #10151df7;
+  box-shadow: 0 4px 22px #0006;
+}
+.cm-view :is(.cm-quick, .cm-modes, .ct-editions) button {
+  flex: 1;
+  white-space: nowrap;
+  font: 550 12px/1.25 var(--font-sans);
+  text-align: center;
+  color: #becad6;
+  padding: 7px 11px;
+  border-radius: 6px;
+}
+.cm-view :is(.cm-quick, .cm-modes, .ct-editions) button:hover {
+  background: #ffffff14;
+  color: #fff;
+}
+.cm-view :is(.cm-quick, .cm-modes, .ct-editions) button[aria-pressed='true'] {
+  color: #a7eeff;
+  background: #19404f;
+  box-shadow: inset 0 0 0 1px #69d9ff48;
+}
+.cm-view .ct-picker {
+  padding: 13px 14px 8px;
+}
+.cm-view .ct-picker select {
+  font-size: 14px;
+  font-weight: 600;
+}
+.ct-main {
+  padding: 5px 15px 14px;
+  font: 12px/1.48 var(--font-sans);
+  color: var(--cm-muted);
+}
+.ct-main h3 {
+  font-size: 13px;
+  color: #fff;
+  font-weight: 600;
+}
+.ct-caption span {
+  color: #ffcc89;
+  font: 10px var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+}
+.cm-view .ct-editions {
+  margin: 9px 0 11px;
+}
+.cm-view .ct-editions button {
+  padding: 7px 3px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.ct-key {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0 7px;
+  font-size: 12px;
+}
+.ct-key :is(th, td) {
+  text-align: right;
+  font-weight: 500;
+  padding: 7px 0 7px 6px;
+  border-bottom: 1px solid var(--cm-divider);
+}
+.ct-key th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+.ct-key thead th {
+  font: 500 10px var(--font-mono);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+.ct-key tbody th span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #e2ebf6;
+  line-height: 1.35;
+}
+.ct-key i {
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px #fff5;
+}
+.ct-key td {
+  font: 12px var(--font-mono);
+  min-width: 54px;
+}
+.ct-gain {
+  color: #7fe6c2;
+}
+.ct-loss {
+  color: #ffa69c;
+}
+.ct-tip {
+  font-size: 11px;
+  line-height: 1.48;
+}
+.ct-note {
+  margin: 9px 0;
+  color: #becad8;
+}
+.ct-dispatch {
+  padding: 10px 11px;
+  border-radius: 8px;
+  background: #8cccff0c;
+  border-left: 2px solid #6caccf;
+  margin: 12px 0 6px;
+  color: #c3cfde;
+}
+.ct-dispatch h4 {
+  font-size: 12px;
+  color: #e6f3ff;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.ct-toggle {
+  padding: 11px 0;
+  margin-top: 13px;
+  border-block: 1px solid var(--cm-divider);
+  font-size: 11px;
+}
+.ct-toggle label {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 12px;
+  color: #ebf3fb;
+  cursor: pointer;
+}
+.ct-toggle input {
+  accent-color: var(--cm-link);
+  cursor: pointer;
+  width: 15px;
+  height: 15px;
+}
+.ct-reports button {
+  display: block;
+  border-bottom: 1px solid var(--cm-divider);
+  padding: 9px 0;
+  color: #edf4ff;
+}
+.ct-reports button:hover {
+  text-decoration: underline;
+}
+.ct-reports strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 11px;
+  color: var(--cm-link);
+}
+.ct-main details p,
+.ct-reports p {
+  margin-top: 8px;
+}
+.ct-main summary {
+  cursor: pointer;
+  padding: 12px 0 3px;
+  color: var(--cm-link);
+}
+@media (max-width: 1100px) {
+  .cm-view .cm-quick {
+    left: 46%;
+    top: 86px;
+  }
+  .cm-view .cm-quick button {
+    padding: 7px 8px;
+  }
+  .ct-main {
+    padding-inline: 11px;
+  }
+  .ct-key td {
+    min-width: 44px;
+  }
+}
+@media (max-width: 915px), (max-height: 560px) {
+  .cm-view .cm-quick {
+    display: none;
+  }
+  .cm-view .ct-picker {
+    padding: 6px 10px;
+  }
+  .cm-modes {
+    margin-top: 5px;
+  }
+  .cm-view .cm-panel:has(.ct-main) {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+  .ct-main.cm-list {
+    overflow-y: visible;
+  }
+}

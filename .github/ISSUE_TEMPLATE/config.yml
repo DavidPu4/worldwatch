@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/DavidPu4/worldwatch/blob/main/SECURITY.md
+    about: Report anything exploitable privately. Do not open a public issue for it.
+  - name: Setup and quick start
+    url: https://github.com/DavidPu4/worldwatch#run-locally
+    about: Start Worldwatch locally and configure optional data sources.
+  - name: Known issues
+    url: https://github.com/DavidPu4/worldwatch/blob/main/docs/KNOWN-ISSUES.md
+    about: Check here before filing. Your problem may already be tracked with a workaround.

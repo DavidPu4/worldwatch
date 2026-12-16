@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ethiopia",
+    "name": "Ethiopia",
+    "codes": [
+      "ET"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_Civil_War_(2020-present).svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Rr016, NordNordWest, Socialwave597, Ecrusized, Boud and Wikimedia Commons contributors",
+    "bounds": [
+      32.7,
+      2.9,
+      48.3,
+      15.3
+    ],
+    "groups": [
+      {
+        "name": "Federal government and allies",
+        "colors": [
+          "#ebc0b3"
+        ]
+      },
+      {
+        "name": "Tigray regional authorities",
+        "colors": [
+          "#cae7c4"
+        ]
+      },
+      {
+        "name": "Oromo Liberation Army",
+        "colors": [
+          "#c0beee"
+        ]
+      },
+      {
+        "name": "Fano",
+        "colors": [
+          "#d3cfcf"
+        ]
+      },
+      {
+        "name": "Afar National Unity Revolutionary Front",
+        "colors": [
+          "#f8b2f2"
+        ]
+      }
+    ],
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/8/8f/20261004051508%21Ethiopian_Civil_War_%282020-present%29.svg",
+      "date": "2026-10-02",
+      "sha256": "e77194875c2f65bd88ed3ba4c5ef26ec0b49fdd8b221a3e982bcf1fba7dfa1e4"
+    },
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ethiopian_Civil_War_%282020-present%29.svg",
+      "date": "2026-10-16",
+      "sha256": "26b980fdf8b911b4bab56c0c4ff55857e5cd55fd8e26f0accdea24dc67a4a70b"
+    },
+    "note": "Both October editions use the same five categories. Earlier maps used different shading. Differences may reflect editorial revisions and adjustments to the mapped border."
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "somalia",
+    "name": "Somalia",
+    "codes": ["SO"],
+    "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Somali_Civil_War.svg",
+    "license": "CC BY 4.0",
+    "credit": "X-Wu-Z, Zabezt and Wikimedia Commons contributors. Base map by Eric Gaba (Sting), CC BY-SA 3.0",
+    "bounds": [40.5, -2.05, 51.9, 12.4],
+    "groups": [
+      {
+        "name": "Federal government and allies",
+        "colors": ["#fdcaca", "#fccaca", "#fdcbca", "#fcc9ca", "#fecbcb"]
+      },
+      {
+        "name": "Al-Shabaab",
+        "colors": ["#b2b1ac", "#b2b2ac", "#b2b1ad", "#b1b1ac", "#b1b0ad", "#aeaeac", "#b0b0ac"]
+      },
+      { "name": "Puntland administration", "colors": ["#eeb9ee", "#eebaee"] },
+      { "name": "Somaliland administration", "colors": ["#e0d774"] },
+      { "name": "Jubaland administration", "colors": ["#79d47b", "#7ad57a", "#3ec141"] }
+    ],
+    "old": {
+      "date": "2026-01-10",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/e/ec/20260228183636%21Map_of_the_Somali_Civil_War.svg",
+      "sha256": "73fa0db42036e54d452e7f6dad1275235470b499b0a81fe489ae145b51482634"
+    },
+    "new": {
+      "date": "2026-02-28",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Map_of_the_Somali_Civil_War.svg",
+      "sha256": "7f8d821c7bb39c54e728bf471e787485b1550e2ec27bf85918fcfac368b663e6",
+      "bounds": [40.48433, -2.05705, 51.89996, 12.41506]
+    },
+    "note": "These editions distinguish regional administrations within Somalia. The shading simplifies overlapping claims and does not distinguish hatching or small enclaves. Dates refer to map revisions."
+  },
+  {
+    "id": "mali",
+    "name": "Mali",
+    "codes": ["ML"],
+    "source": "https://commons.wikimedia.org/wiki/File:MaliWar.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Borysk5, BorysMapping, HetmanTheResearcher and Wikimedia Commons contributors. Base map by NordNordWest",
+    "bounds": [-12.6, 9.7, 4.8, 25.5],
+    "exclude": [[0, 0, 0.339, 0.377]],
+    "groups": [
+      { "name": "Malian government and allies", "colors": ["#ffaaaa"] },
+      { "name": "Azawad movements", "colors": ["#aaffaa"] },
+      { "name": "Islamic State in the Greater Sahara", "colors": ["#b4b2ae"] },
+      { "name": "Plateforme alliance", "colors": ["#ffeeaa"] }
+    ],
+    "old": {
+      "date": "2025-11-24",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/1/19/20260427131512%21MaliWar.svg",
+      "sha256": "260902a51b9282bc7eae178a4975802147386ccf855e0d17fd0c87821547b93d"
+    },
+    "new": {
+      "date": "2026-10-11",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/MaliWar.svg",
+      "sha256": "08b02c6f34718a6ea6168272cd3c571555ab04c2fe661f759dacf503e0b57e01"
+    },
+    "note": "Only Mali is shown. The source uses similar white and cream shades for JNIM and unlabeled areas, so both are omitted. The Azawad category combines the two editions’ different coalition labels."
+  }
+]

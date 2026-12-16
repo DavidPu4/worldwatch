@@ -1,0 +1,79 @@
+[
+  {
+    "id": "yemen",
+    "name": "Yemen",
+    "codes": ["YE"],
+    "source": "https://commons.wikimedia.org/wiki/File:Yemeni_Civil_War.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Ali Zifan, BorysMapping, Ecrusized, NordNordWest and Wikimedia Commons contributors",
+    "bounds": [41.8, 11.4, 54.7, 19.5],
+    "groups": [
+      { "name": "Presidential Leadership Council government", "colors": ["#ffcccc"] },
+      { "name": "Houthi authorities", "colors": ["#cae7c4", "#7fa6a6", "#7fa5a5"] }
+    ],
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/9/96/20260907132443%21Yemeni_Civil_War.svg",
+      "date": "2026-01-11",
+      "sha1": "73b203d8b7db467fcbd2021ea0c43b6369afe2cf"
+    },
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/9/96/20261116130624%21Yemeni_Civil_War.svg",
+      "date": "2026-11-15",
+      "sha1": "23bc68740927777b15d37734063a9971e2ae4819"
+    },
+    "note": "Only the two largest categories are comparable across both editions. Smaller groups and areas without clear shading are omitted."
+  },
+  {
+    "id": "sudan",
+    "name": "Sudan",
+    "codes": ["SD"],
+    "source": "https://commons.wikimedia.org/wiki/File:War_in_Sudan_(2023).svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "ElijahPepe, Miki1234568, BorysMapping, Salah Abdalla 26, NordNordWest and Wikimedia Commons contributors",
+    "bounds": [21.5, 8.4, 39, 23.3],
+    "groups": [
+      { "name": "Sudanese Armed Forces", "colors": ["#ffcccc"] },
+      { "name": "Rapid Support Forces", "colors": ["#7fa6a6", "#7fa5a5"] },
+      { "name": "SPLM-N (al-Hilu)", "colors": ["#e3d975"] },
+      { "name": "RSF and SPLM-N joint control", "colors": ["#ffae70", "#ffad71", "#ffac6f"] },
+      { "name": "SLM (al-Nur)", "colors": ["#800033"] }
+    ],
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/5/52/20260428152621%21War_in_Sudan_%282023%29.svg",
+      "date": "2026-03-27",
+      "sha1": "9ec0562a29e24b545f43f31d857192398ec02284"
+    },
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/5/52/20261215185216%21War_in_Sudan_%282023%29.svg",
+      "date": "2026-11-15",
+      "sha1": "ad81139c97e96bbca73c8287fd992fcfe88fd014"
+    },
+    "note": "The map was redrawn between editions. Differences in broad areas may reflect editorial changes, especially where local control was disputed."
+  },
+  {
+    "id": "drc",
+    "name": "Eastern DR Congo",
+    "codes": ["CD"],
+    "source": "https://commons.wikimedia.org/wiki/File:M23_Offensive_Map.svg",
+    "license": "CC0 1.0",
+    "credit": "MrBLOCKiron, BorysMapping, Croomfolk and Wikimedia Commons contributors, with OpenStreetMap contributors",
+    "bounds": [27.739, -3.176, 29.694, -0.072],
+    "clip": [28.401, -1.815, 29.694, -0.263],
+    "groups": [
+      { "name": "M23-shaded area", "colors": ["#ffd1d1"] }
+    ],
+    "old": {
+      "bounds": [28.401, -1.815, 29.705, -0.263],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/c/cd/20250105191356%21M23_Offensive_Map.svg",
+      "date": "2024-12-27",
+      "sha1": "751b9ef127d87e3a2207ff4ee458ce251fe6f514"
+    },
+    "new": {
+      "bounds": [27.739, -3.176, 29.694, -0.072],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/c/cd/20250806034122%21M23_Offensive_Map.svg",
+      "date": "2025-04-03",
+      "sha1": "022ad8f969b13a645120f498a860e2d91d21615a"
+    },
+    "note": "The comparison covers only the shared portion of North Kivu. The April edition retains March 2025 shading. Unshaded areas have no assigned control. Lake outlines provide approximate alignment."
+  }
+]

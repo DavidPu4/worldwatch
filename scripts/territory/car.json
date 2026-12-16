@@ -1,0 +1,29 @@
+[
+  {
+    "id": "car",
+    "name": "Central African Republic",
+    "codes": ["CF"],
+    "source": "https://commons.wikimedia.org/wiki/File:War_in_Central_African_Republic.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Borysk5, BorysMapping and Wikimedia Commons contributors. Base map by NordNordWest",
+    "bounds": [14.1, 2, 27.7, 11.3],
+    "groups": [
+      { "name": "Government and allies", "colors": ["#ffcccc"] },
+      { "name": "FPRC", "colors": ["#d7f4e3"] },
+      { "name": "UPC", "colors": ["#aaffaa"] },
+      { "name": "PRNC", "colors": ["#80e5ff"] },
+      { "name": "Anti-balaka (CPC)", "colors": ["#e3d975"] }
+    ],
+    "old": {
+      "date": "2024-11-12",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/e/ec/20251123120100%21War_in_Central_African_Republic.svg",
+      "sha256": "539a726a0afa6a46eed5ec194198bd360a6abfe93f997f183cb9df8677776b25"
+    },
+    "new": {
+      "date": "2025-09-05",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/War_in_Central_African_Republic.svg",
+      "sha256": "cd2353c09e239239ab65674970f8fd84662a5031d0c24324cf120dcc73325cba"
+    },
+    "note": "Dates come from the map captions. The editions were published on November 16, 2024 and November 23, 2025. The comparison tracks five broad categories across shifting alliances. Smaller groups, protected areas and unassigned land are omitted."
+  }
+]

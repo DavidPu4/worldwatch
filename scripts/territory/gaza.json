@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gaza",
+    "name": "Gaza Strip",
+    "codes": ["PS"],
+    "source": "https://commons.wikimedia.org/wiki/File:October_2023_Gaza%E2%88%92Israel_conflict.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Ecrusized, influenced by Rr016, and Wikimedia Commons contributors",
+    "bounds": [34.157, 31.1807, 34.8109, 31.66],
+    "clip": [34.19, 31.2, 34.59, 31.61],
+    "km": 1,
+    "minChange": 3,
+    "extract": { "path2837": "#f50000", "path13-9": "#0038b8" },
+    "groups": [
+      { "name": "Palestinian control", "colors": ["#f50000"] },
+      { "name": "Israeli control or earlier advance", "colors": ["#0038b8"] }
+    ],
+    "old": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/archive/3/3d/20260410054915%21October_2023_Gaza%E2%88%92Israel_conflict.svg",
+      "date": "2026-02-10",
+      "sha256": "3a73f29e4c8190fd72e8b4c87d6d3fe8f515639a4a2ac074dc7fe4afe184d7d5"
+    },
+    "new": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/October_2023_Gaza%E2%88%92Israel_conflict.svg",
+      "date": "2026-05-15",
+      "sha256": "a31b60e9edd85641335f20ec1be239b0505bdaaa3d8f1101ca6123a1b2d58e95"
+    },
+    "note": "Both editions label the two areas by control. Earlier editions also mapped the furthest Israeli advance. These approximate historical outlines cannot establish continuing control or the dates of changes."
+  }
+]
